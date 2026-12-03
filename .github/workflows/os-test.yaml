@@ -1,6 +1,5 @@
 name: os-test
 
-
 on:
   push:
     branches:
